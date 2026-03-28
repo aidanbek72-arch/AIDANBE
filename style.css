@@ -1,0 +1,89 @@
+* {
+  padding: none;
+  margin: none;
+  list-style: none;
+}
+
+span {
+  position: relative;
+  top: 100px;
+  font-weight: 900;
+  font-size: 20px;
+}
+
+.blocks {
+  display: flex;
+  justify-content: center;
+  margin-top: 100px;
+}
+
+.blocks .block1 {
+  background: #355070;
+  padding: 120px 60px;
+}
+
+.blocks .block2 {
+  background: #6d597a;
+  padding: 120px 60px;
+}
+
+.blocks .block3 {
+  background: #b56576;
+  padding: 120px 60px;
+}
+
+.blocks .block4 {
+  background: #e56b6f;
+  padding: 120px 60px;
+}
+
+.blocks .block5 {
+  background: #eaac8b;
+  padding: 120px 60px;
+}
+
+.info {
+  display: flex;
+  justify-content: center;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.info .uls {
+  margin-left: 120px;
+}
+
+ul {
+  display: flex;
+  gap: 20px;
+  font-size: 20px;
+  font-weight: 900;
+}
+
+.info .btn {
+  width: 140;
+  height: 24;
+  top: 617px;
+  left: 166px;
+  font-family: Josefin Sans;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 24px;
+  text-align: center;
+}
+
+section {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+}
+
+section .p1 {
+  font-family: Josefin Sans;
+  font-weight: 500;
+  font-size: 23px;
+  leading-trim: NONE;
+  line-height: 24px;
+  letter-spacing: 0%;
+  color:;
+}
